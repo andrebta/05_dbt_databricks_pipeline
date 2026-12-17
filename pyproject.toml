@@ -1,0 +1,19 @@
+[project]
+name = "05-dbt-databricks-pipeline"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Andre Andrade", email = "andrebtaa@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "dbt>=2.0.20",
+]
+
+[project.scripts]
+05-dbt-databricks-pipeline = "05_dbt_databricks_pipeline:main"
+
+[build-system]
+requires = ["uv_build>=0.12.9,<0.13.0"]
+build-backend = "uv_build"
